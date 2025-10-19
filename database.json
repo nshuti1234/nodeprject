@@ -1,0 +1,21 @@
+[
+    {
+        "no":1,
+        "ubwoko":"biology",
+        "days":6,
+        "publish": false
+
+    },
+    {
+         "no":3,
+        "ubwoko":"chemistry",
+        "days":43,
+        "publish": true
+    },
+    {
+         "no":4,
+        "ubwoko":"math",
+        "days":32,
+        "publish": false
+    }
+]
